@@ -20,3 +20,4 @@ Esta página serve como um guia dos diferentes eventos históricos ocorridos em 
 - [[Ataque à Caelora]] (30 DA, [[Vernália]])
 - [[Noite das Abóboras]] (79 DA, [[Vernália]])
 - [[Surto de Lumina]] (80 DA, [[Vernália]])
+- [[Caçada dos Heróis]] (80 DA, [[Vernália]])

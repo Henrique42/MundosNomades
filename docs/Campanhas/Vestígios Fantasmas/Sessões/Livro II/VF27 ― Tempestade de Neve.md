@@ -59,7 +59,7 @@ Saindo de Porto Lobo, Dr. Watson se encontra com Manah e Ignacius, a vidente e s
 
 ### Presente - Grupo 1
 
-Após a noite inquieta da batalha, o grupo passa algumas horas do dia relaxando para se sentirem revigorados. Lavenza encontra um livro para ler sobre paisagens de Vernália, Marduk prefere continuar a dormir e Tamur decide meditar sobre a [[Espada do Líder da Alcateia|espada]] que lhe foi dada pelo grupo, o que o leva a entrar em uma espécie de sonho.
+Após a noite inquieta da batalha, o grupo passa algumas horas do dia relaxando para se sentirem revigorados. Lavenza encontra um livro para ler sobre paisagens de Vernália, Marduk prefere continuar a dormir e Tamur decide meditar sobre a [[Espada da Alcateia|espada]] que lhe foi dada pelo grupo, o que o leva a entrar em uma espécie de sonho.
 
 No sonho, Tamur se encontra em um vazio escuro onde ele vê um [[Arendel|guerreiro]] de armadura que ele não reconhece. Tamur questiona o homem sobre sua identidade e o guerreiro responde oferecendo uma caneca de cerveja, algo que o dragonborn não pode recusar. Depois desse acontecido, Tamur vê o guerreiro enfrentando um [[Rei Lobo|lobisomem]], mas logo retorna à realidade e encerra sua meditação.
 

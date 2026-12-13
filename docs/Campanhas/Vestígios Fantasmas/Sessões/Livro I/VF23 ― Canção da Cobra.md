@@ -41,7 +41,7 @@
 - [[Roberta Araújo]]
 - [[Geraldo e Jéssica]] e [[Miranda]]
 - Dona do Bar
-- [[Mestre dos Espelhos]]
+- [[Menandra|Mestre dos Espelhos]]
 - [[Mordomo|Mordomo misteriosa]] *(brevemente)* 
 - [[Capra]]
 

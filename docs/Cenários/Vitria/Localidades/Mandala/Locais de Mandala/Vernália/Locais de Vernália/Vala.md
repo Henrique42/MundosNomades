@@ -1,0 +1,3 @@
+A **Vala** era uma prisão especial para monstros, localizada no subsolo de uma das ilhas do arquipélago de [[Vernália]].
+
+No ano 77 DA, os prisioneiros ali detidos se revoltaram, garantindo-lhes o controle da ilha. Os [[Frente de Libertação de Umurangi|revolucionários]] decidiram fundar uma comunidade de monstros no local, a qual eles nomearam **Umurangi**. Assim, começaram os conflitos armados entre Vernália e Umurangi.

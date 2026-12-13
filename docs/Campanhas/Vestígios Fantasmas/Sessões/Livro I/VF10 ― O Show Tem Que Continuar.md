@@ -27,7 +27,7 @@
 
 ### Com Combate
 
-- [[Mestre dos Espelhos|Palhaço chefe]]
+- [[Menandra|Palhaço chefe]]
 - Tom, a Fera
 
 ### Sem Combate

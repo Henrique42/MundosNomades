@@ -2,21 +2,23 @@ Esta página serve como uma lista dos personagens presentes no cenário de [[Vit
 
 ## PCs
 
-!!!info
-	Os personagens a seguir foram utilizados pelos jogadores nas campanhas [[Vestígios Fantasmas]] (VF) e [[VF Confidencial]] (VFC).
+Os personagens a seguir foram utilizados pelos jogadores nas campanhas [[Vestígios Fantasmas]] (VF) e [[VF Confidencial]] (VFC).
 
-- [[Aenoir]] (VF)
-- [[Bok]] (VFC)
-- [[Cabeça]] (VFC)
-- [[Elizabeth]] (VFC)
-- [[Lavenza]] (VF)
-- [[Marduk]] (VF)
-- [[Nalvan]] (VFC)
-- [[Rhogar]] (VF)
-- [[Sherlock]] (VF)
-- [[Tamur]] (VF)
-- [[Vamas]] (VF)
-- [[Watson]] (VF)
+| Campanha |  Personagem   |    Jogador    |
+| :------: | :-----------: | :-----------: |
+|    VF    |  [[Aenoir]]   |  [[Saymon]]   |
+|    VF    |  [[Lavenza]]  | [[Clenildo]]  |
+|    VF    |  [[Marduk]]   |  [[Antônio]]  |
+|    VF    |  [[Rhogar]]   |  [[Anthony]]  |
+|    VF    | [[Sherlock]]  |  [[Emanoel]]  |
+|    VF    |   [[Tamur]]   | [[Guilherme]] |
+|    VF    |   [[Vamas]]   |   [[Paulo]]   |
+|    VF    |  [[Watson]]   |  [[Emanoel]]  |
+|   VFC    |    [[Bok]]    | [[Guilherme]] |
+|   VFC    |  [[Cabeça]]   |  [[Emanoel]]  |
+|   VFC    | [[Elizabeth]] | [[Clenildo]]  |
+|   VFC    |  [[Nalvan]]   |  [[Saymon]]   |
+
 
 ---
 
@@ -24,7 +26,9 @@ Esta página serve como uma lista dos personagens presentes no cenário de [[Vit
 
 ### A
 
+- [[Albus I]]
 - [[Alice]]
+- [[Aliór]]
 - [[Arendel]]
 - [[Átropos]]
 
@@ -50,6 +54,7 @@ Esta página serve como uma lista dos personagens presentes no cenário de [[Vit
 
 ### E
 
+- [[Eládio I]]
 - [[Eliot Andriessen]]
 
 ### F
@@ -60,6 +65,7 @@ Esta página serve como uma lista dos personagens presentes no cenário de [[Vit
 - [[Fídias, o Orador]]
 - [[Fifi]]
 - [[Figura Encapuzada]]
+- [[Franz]]
 - [[Fritz Germain]]
 
 ### G
@@ -92,10 +98,11 @@ Esta página serve como uma lista dos personagens presentes no cenário de [[Vit
 
 - [[Manah]]
 - [[Melchor II]]
-- [[Mestre dos Espelhos]]
+- [[Menandra]]
 - [[Miranda]]
 - [[Mocho]]
 - [[Mordomo]]
+- [[Mulher Translúcida]]
 
 ### N
 
@@ -105,6 +112,7 @@ Esta página serve como uma lista dos personagens presentes no cenário de [[Vit
 
 - [[O Observador]]
 - [[Ophiel]]
+- [[Órga]]
 - [[Oru]]
 
 ### R
@@ -119,10 +127,12 @@ Esta página serve como uma lista dos personagens presentes no cenário de [[Vit
 - [[Sérgio, o Guarda]]
 - [[Siene]]
 - [[Sirion]]
+- [[Sumo-Sacerdote de Alcór]]
 
 ### T
 
 - [[Teresa Madel]]
+- [[Três Guardiões da Árvore]]
 - [[Três Irmãs Invernais]]
 
 ### U

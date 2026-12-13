@@ -29,9 +29,9 @@
 
 ## Sobre
 
-- No passado, Átropos foi morta pela Inquisição Vernaliana (um destino similar ao de suas duas irmãs).
+- No passado, Átropos foi morta pela Inquisição Vernaliana (um destino similar ao de suas duas irmãs) *(Sessão: [[VF18 ― Vire a Página]])*.
 
-- Em algum momento, a bruxa foi revivida pela entidade conhecida como "[[O Observador]]", ganhando o título de "A Serpente do Ódio".
+- Em algum momento, a bruxa foi revivida pela entidade conhecida como "[[O Observador]]", ganhando o título de "A Serpente do Ódio" *(Sessões: [[VF18 ― Vire a Página]] e [[VF23 ― Canção da Cobra]])*.
 
 - No ano de 79 DA, Átropos coordenou um ataque à cidade de [[Porto Lobo]], a chamada [[Noite das Abóboras]]. Ela acabou sendo derrotada por um [[SAPO#Gomes SNA|grupo de investigadores da SAPO]]. Seu corpo foi engolido pelas sombras do Observador *(Sessão: [[VF23 ― Canção da Cobra]])*.
 

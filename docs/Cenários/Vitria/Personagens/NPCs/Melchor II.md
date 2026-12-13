@@ -1,4 +1,4 @@
-O **Rei Melchor II** foi o monarca de [[Vernália]] durante o início da campanha [[Vestígios Fantasmas]].
+O rei **Melchor II** foi o monarca de [[Vernália]] durante o início da campanha [[Vestígios Fantasmas]].
 
 ---
 
@@ -17,7 +17,10 @@ O **Rei Melchor II** foi o monarca de [[Vernália]] durante o início da campanh
 	- **Afiliação:** 
 		- [[Vernália|Coroa de Vernália]]
 		- Casa Feldia
-	- **Família:** ?
+	- **Família:** 
+		- [[Eládio I]] *(Filho)*
+		- [[Albus I]] *(Ancestral)*
+		- Maria Feldia *(Ancestral)*
 	- **Situação:** Morto
 	---
 	### Primeira Aparição

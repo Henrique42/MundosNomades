@@ -16,5 +16,6 @@ Desconhecido.
 
 - [[Chien]] *(Líder)*
 - [[Garou]]
+- [[Órga]]
 - [[Rei Lobo]] *(Ancestral)*
 - [[Zaara]]

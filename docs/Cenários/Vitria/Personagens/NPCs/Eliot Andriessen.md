@@ -1,4 +1,4 @@
-**Eliot Andriessen**, também conhecido como **Capitão Anderson**, é o atual líder da guarda da cidade de [[Porto Lobo]].
+**Eliot Andriessen**, também conhecido como **Capitão Anderson**, é o atual comandante da Guarda Real de [[Vernália]].
 
 ---
 
@@ -13,8 +13,10 @@
 	- **Alcunha(s):** Capitão Anderson
 	- **Espécie:** Elfo
 	- **Gênero:** Masculino
-	- **Ocupação:** Capitão da Guarda
-	- **Afiliação:** [[Porto Lobo |Cidade de Porto Lobo]]
+	- **Ocupação:** Capitão da Guarda Real
+	- **Afiliação:** 
+		- [[Porto Lobo |Cidade de Porto Lobo]] *(Anteriormente)*
+		- [[Vernália|Coroa de Vernália]]
 	- **Família:** ?
 	- **Situação:** Vivo
 	---
@@ -28,4 +30,4 @@
 
 - Elliot faz parte de uma casa nobre falida de Étincelle *(Sessão: [[VF20 ― Mosca na Parede]])*.
 
-- Já em [[Vernália]], ele fez amizade com o filho do rei [[Melchor II]], o que o ajudou a ganhar prestígio rapidamente no país *(Sessão: [[VF21 ― Martelos e Pregos]])*.
+- Já em [[Vernália]], ele fez amizade com [[Eládio I]], então príncipe vernaliano, o que o ajudou a ganhar prestígio rapidamente no país *(Sessão: [[VF21 ― Martelos e Pregos]])*.

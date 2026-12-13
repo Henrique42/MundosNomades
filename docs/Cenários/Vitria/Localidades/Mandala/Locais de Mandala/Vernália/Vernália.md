@@ -46,7 +46,7 @@ Vernália é um país insular, mais conhecido por ter sido o berço de heróis d
 	- **AA:** Antes da Aliança
 	- **DA:** Depois da Aliança
 
-No passado, a região conhecida como **Arquipélago Vernaliano**, era composta por um conjunto de cidades-estados independentes. Em 555 AA, elas foram unificadas por **Albus Feldia**, mais tarde conhecido como Albus I. Assim, o **Reino de Vernália** foi fundado.
+No passado, a região conhecida como **Arquipélago Vernaliano**, era composta por um conjunto de cidades-estados independentes. Em 555 AA, elas foram unificadas por **Albus Feldia**, mais tarde conhecido como [[Albus I]]. Assim, o **Reino de Vernália** foi fundado.
 
 Além disso, **Ciprino**, cidade-estado que era governada por Albus na época, se tornou a capital da nação recém-nascida.
 
@@ -72,6 +72,6 @@ Durante o governo de Melchor II, diversos eventos de teor sobrenatural ocorreram
 
 #### Governo Eládio I (79 DA - Presente)
 
-Atualmente, o monarca do país é **Eládio I**, o qual assumiu a coroa no final de 79 DA após a morte de seu pai, o rei Melchor II, em decorrência de uma doença desconhecida.
+Atualmente, o monarca do país é [[Eládio I]], o qual assumiu a coroa no final de 79 DA após a morte de seu pai, o rei Melchor II, em decorrência de uma doença desconhecida.
 
 Um dos primeiros decretos de Eládio I foi o início do chamado "Projeto Vanguarda".

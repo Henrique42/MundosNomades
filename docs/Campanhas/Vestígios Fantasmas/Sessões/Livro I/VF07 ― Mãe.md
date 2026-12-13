@@ -51,4 +51,4 @@
 
 ---
 
-[[VF06 ― Continue Pescando|<< Anterior]] | [[VF08 ― Sombras em um Espelho|Próxima >>]]
+[[VF06 ― Continue Pescando|<< Anterior]] | [[VF08 ― Galeria dos Espelhos|Próxima >>]]

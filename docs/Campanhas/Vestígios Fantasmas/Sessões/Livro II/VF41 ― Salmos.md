@@ -61,7 +61,7 @@ Na praça central, os investigadores passam por um ritual sendo realizado pelos 
 
 ### Descanso dos Mortais
 
-Devido a sua exaustão, a Gomes SNA decide se retirar cedo e retornar a SAPO. Após alguns dias de descanso, eles recebem mais notícias do que está acontecendo em Ciprino. Aparentemente, a epidemia causou estragos tanto na Vila Lumina quanto nas zonas nobres da cidade. O mais surpreendente, no entanto, foi a forma na qual o rei, Eládio I, lidou com o [[Surto de Lumina|ocorrido]]. Graças a um decreto dele, as famílias nobres com membros ligados ao bordel tiveram seus bens confiscados, para o descontentamento de pessoas de poder.
+Devido a sua exaustão, a Gomes SNA decide se retirar cedo e retornar a SAPO. Após alguns dias de descanso, eles recebem mais notícias do que está acontecendo em Ciprino. Aparentemente, a epidemia causou estragos tanto na Vila Lumina quanto nas zonas nobres da cidade. O mais surpreendente, no entanto, foi a forma na qual o rei, [[Eládio I]], lidou com o [[Surto de Lumina|ocorrido]]. Graças a um decreto dele, as famílias nobres com membros ligados ao bordel tiveram seus bens confiscados, para o descontentamento de pessoas de poder.
 
 Um tempo depois, os investigadores receberam uma carta - um convite de Lana para uma reunião, mais especificamente. Assim, eles decidiram ir novamente até o templo de Capra.
 
@@ -80,4 +80,4 @@ Nesse contexto, ambas as partes decidem cooperar, tanto na batalha contra o inim
 
 ---
 
-[[VF40 ― Cinzas|<< Anterior]] | Próxima >>
+[[VF40 ― Cinzas|<< Anterior]] | [[VF42 ― Um Cavalo Sem Nome|Próxima >>]]

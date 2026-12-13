@@ -43,7 +43,7 @@ Durante as conversas, eles descobriram que [[Joaquim]], filho de um padeiro e ex
 
 A segunda missão do grupo foi investigar o desaparecimento de várias crianças pela cidade. Após vasculhar a casa de uma das vítimas, eles descobriram que o culpado utilizou alguma espécie de espelho mágico para realizar o ato. Investigando mais a fundo, eles perceberam que todas as pistas levavam à um circo que, na época, era recém-chegado na cidade.
 
-No circo, eles atravessaram um dos espelhos mágicos e foram parar em um [[O 'Outro Circo'|"reflexo sombrio"]] do lugar. No fim, eles conseguiram derrotar os palhaços demoníacos e seu líder, o [[Mestre dos Espelhos]], o qual queria usar as crianças como sua plateia eterna. O grupo conseguiu escapar antes do local desmoronar, mas Aenoir acabou sendo amaldiçoada após entrar em contato com o cálice do chefe inimigo.
+No circo, eles atravessaram um dos espelhos mágicos e foram parar em um [[O 'Outro Circo'|"reflexo sombrio"]] do lugar. No fim, eles conseguiram derrotar os palhaços demoníacos e seu líder, o [[Menandra|Mestre dos Espelhos]], o qual queria usar as crianças como sua plateia eterna. O grupo conseguiu escapar antes do local desmoronar, mas Aenoir acabou sendo amaldiçoada após entrar em contato com o cálice do chefe inimigo.
 
 ---
 

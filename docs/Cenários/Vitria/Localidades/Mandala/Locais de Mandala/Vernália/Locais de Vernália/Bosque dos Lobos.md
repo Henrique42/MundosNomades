@@ -6,9 +6,11 @@ No passado, o bosque era tido como um local sagrado por tribos de lobisomens que
 
 ## Locais Importantes
 
-- Acampamento das Harpias *(destruído)*;
-- Monte Alba;
-- Santuário na Floresta.
+- **Acampamento das Harpias** *(destruído)*;
+
+- **Monte Maria**;
+
+- **Santuário na Floresta**.
 
 ---
 

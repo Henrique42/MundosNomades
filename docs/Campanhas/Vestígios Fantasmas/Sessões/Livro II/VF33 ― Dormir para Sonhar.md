@@ -31,7 +31,7 @@
 - [[Fifi]] (Fada Confeiteira)
 - Guardas de Ponta Floresta
 - [[Igor]] (Flashback)
-- **Nos sonhos:** [[Arendel]], [[Rei Lobo]], [[Sherlock]], Eládio, [[Eliot Andriessen]] e [[Mordomo]]
+- **Nos sonhos:** [[Arendel]], [[Rei Lobo]], [[Sherlock]], [[Eládio I]], [[Eliot Andriessen]] e [[Mordomo]]
 
 ---
 
@@ -81,7 +81,7 @@ Terminando seu transe, Aenoir repara que tem algo de estranho no céu: uma lua r
 
 #### Tamur
 
-Tamur sonha com o guerreiro de armadura que ele havia visto pela primeira vez quando estava treinando com sua [[Espada do Líder da Alcateia|espada]] em Ondas Novas. O guerreiro está no meio de um combate contra um lobisomem, o infame Rei Lobo, o qual empunhava a mesma espada que o draconato carrega atualmente. A visão parece ir para um ponto no futuro onde o lobisomem, agora machucado, se arrasta até um lago onde ele joga a sua espada.
+Tamur sonha com o guerreiro de armadura que ele havia visto pela primeira vez quando estava treinando com sua [[Espada da Alcateia|espada]] em Ondas Novas. O guerreiro está no meio de um combate contra um lobisomem, o infame Rei Lobo, o qual empunhava a mesma espada que o draconato carrega atualmente. A visão parece ir para um ponto no futuro onde o lobisomem, agora machucado, se arrasta até um lago onde ele joga a sua espada.
 
 Após ver tudo isso, uma figura fala com Tamur: o lobisomem. Ele demonstra surpresa em saber que o jovem foi a pessoa que acabou herdando sua espada, mas diz que ele pode ter o que é preciso para usá-la. Além disso, o espírito indica que Tamur pode conseguir liberar seu verdadeiro poder no futuro. O draconato responde que fará bom uso dela.
 

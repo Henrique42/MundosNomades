@@ -29,6 +29,6 @@
 ## Sobre
 
 !!! question "Culto à Capra"
-	- **Mandamentos:** Destruir mortos-vivos, colocar corpos para descansar e reciclar restos, transformando-os em coisas úteis.
-	- **Pecados:** Prender uma alma, profanar um cadáver e roubar uma tumba.
+	- **Mandamentos:** Destruir mortos-vivos; colocar corpos para descansar; reciclar restos, transformando-os em coisas úteis.
+	- **Pecados:** Prender uma alma; profanar um cadáver; roubar uma tumba.
 	- **Símbolo**: Aker (bode preto).

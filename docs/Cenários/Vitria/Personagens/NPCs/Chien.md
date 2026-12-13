@@ -20,6 +20,7 @@
 		- [[Clã Midna]]
 		- Jornal "O Lobo Diário"
 	- **Família:**
+		- [[Órga]] *(Esposa)*
 		- [[Garou]] *(Filho)*
 		- [[Zaara]] *(Filha adotiva)*
 		- [[Clã Midna]]
@@ -34,3 +35,5 @@
 ## Sobre
 
 - Após a [[Noite das Abóboras]], Chien formou uma aliança com a [[SAPO]]. Assim, Garou e Zaara se tornaram investigadores em serviço da organização *(Sessão: [[VF25 ― Despedida]])*.
+
+- Em 70 DA, enquanto se encontravam nos arredores de [[Ciprino]], Chien e a sua família foram atacados pela Guarda Real de [[Vernália]]. Durante o incidente, sua esposa, Órga, acabou sendo presa e levada para a [[Vala]] *(Sessão: [[VF45 ― Coração de Ouro]])*.

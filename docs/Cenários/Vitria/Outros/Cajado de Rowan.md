@@ -5,7 +5,7 @@
 		- Templo de [[Capra]] *(Ex)*
 		- [[Átropos]] *(Ex)*
 		- [[Aenoir]] *(Atual/Metade)*
-		- [[Mestre dos Espelhos]] *(Atual/Metade)*
+		- [[Menandra]] *(Atual/Metade)*
 
 <figure align="center">
 	<img src="https://i.imgur.com/axsuadE.png" style="border: 1px solid black;" alt="Cajado de Rowan" height="360 px">

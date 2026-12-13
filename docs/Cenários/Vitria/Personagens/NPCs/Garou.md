@@ -22,6 +22,7 @@
 		- [[SAPO]]
 	- **Família:**
 		- [[Chien]] *(Pai)*
+		- [[Órga]] *(Mãe)*
 		- [[Zaara]] *(Irmã adotiva)*
 		- [[Clã Midna]]
 	- **Situação:** Vivo
@@ -43,3 +44,5 @@
 </figure>
 
 - Após a [[Noite das Abóboras]], o Clã Midna formou uma aliança com a SAPO. Assim, Garou e Zaara se tornaram investigadores em serviço da organização *(Sessão: [[VF25 ― Despedida]])*.
+
+- Em 70 DA, enquanto se encontravam nos arredores de [[Ciprino]], um pequeno Garou e sua família foram atacados pela Guarda Real de [[Vernália]]. Durante o incidente, sua mãe, Órga, acabou sendo presa e levada para a [[Vala]] *(Sessão: [[VF45 ― Coração de Ouro]])*.

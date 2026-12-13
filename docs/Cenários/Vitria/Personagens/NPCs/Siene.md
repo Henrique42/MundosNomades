@@ -1,4 +1,4 @@
-**Siene** é a divindade que personifica o rio de mesmo nome, conhecido por banhar a cidade de [[Porto Lobo]].
+**Siene** é a divindade menor que personifica o rio de mesmo nome, conhecido por banhar a cidade de [[Porto Lobo]].
 
 ---
 
